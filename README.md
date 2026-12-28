@@ -22,6 +22,11 @@ Compares a resume with a job description, reports a match score, and
 lists the important keywords missing from the resume — the same idea
 behind ATS screening, built in Python with tests.
 
+### [Study Notes Summarizer](https://github.com/alihasnainraza/study-notes-summarizer)
+Turns long study notes into a short summary by selecting the most
+important sentences, with topic keywords — extractive summarization
+in Python, with tests.
+
 ## 🛠️ Currently Learning
 
 - Python for AI development
