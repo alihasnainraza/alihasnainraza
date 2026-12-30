@@ -27,6 +27,11 @@ Turns long study notes into a short summary by selecting the most
 important sentences, with topic keywords — extractive summarization
 in Python, with tests.
 
+### [Spam Message Detector](https://github.com/alihasnainraza/spam-message-detector)
+Checks whether a message looks like spam, suspicious or safe, with a
+score out of 100 and the reasons behind it — a transparent rule-based
+detector in Python, with tests.
+
 ## 🛠️ Currently Learning
 
 - Python for AI development
