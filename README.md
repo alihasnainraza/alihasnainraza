@@ -32,6 +32,21 @@ Checks whether a message looks like spam, suspicious or safe, with a
 score out of 100 and the reasons behind it — a transparent rule-based
 detector in Python, with tests.
 
+### [Movie Recommender](https://github.com/alihasnainraza/movie-recommender)
+Recommends movies similar to one you liked, with a similarity score
+and shared genres/keywords — content-based TF-IDF cosine similarity
+over a small built-in catalog in Python, with tests.
+
+### [Rule-Based Chatbot](https://github.com/alihasnainraza/rule-based-chatbot)
+Answers questions about Ali, his AI studies and his projects using
+hand-written intent patterns with an honest fallback — rule-based
+pattern matching in Python, not an LLM, with tests.
+
+### [Language Detector](https://github.com/alihasnainraza/language-detector)
+Identifies whether a text is English, Roman Urdu, Spanish, French or
+German, with a confidence score and the marker words behind it —
+stopword-based detection in Python, with tests.
+
 ## 🛠️ Currently Learning
 
 - Python for AI development
