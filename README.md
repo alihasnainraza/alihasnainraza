@@ -47,6 +47,11 @@ Identifies whether a text is English, Roman Urdu, Spanish, French or
 German, with a confidence score and the marker words behind it —
 stopword-based detection in Python, with tests.
 
+### [AI Snake Game](https://github.com/alihasnainraza/ai-snake-game)
+A Snake game the AI plays by itself — BFS pathfinding finds the
+shortest route to the apple and checks for traps before eating, so it
+stays alive. Playable in the browser, with a Python engine and tests.
+
 ## 🛠️ Currently Learning
 
 - Python for AI development
