@@ -52,6 +52,11 @@ A Snake game the AI plays by itself — BFS pathfinding finds the
 shortest route to the apple and checks for traps before eating, so it
 stays alive. Playable in the browser, with a Python engine and tests.
 
+### [Invoice Generator](https://github.com/alihasnainraza/invoice-generator)
+A professional invoice tool for freelancers — type the client and items
+and the invoice updates live, with discount-then-tax totals, exact
+decimal rounding and one-click PDF. Tested Python calculation core.
+
 ## 🛠️ Currently Learning
 
 - Python for AI development
